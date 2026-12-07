@@ -2,24 +2,22 @@
   "schema": "farkos-driver-catalog-v1",
   "product": "Fark-OS",
   "arch": "x86_64",
-  "build_tag": "20261207-082314",
-  "release_tag": "v6.0.0-20261207-082314",
+  "build_tag": "20261207-132620",
+  "release_tag": "v6.0.0-20261207-132620",
   "items": [
     {
       "id": "fw.wireless.regdb",
       "kind": "firmware",
       "name": "Wi-Fi 全球无线监管数据库 (regulatory.db)",
       "description": "用于 cfg80211 解除无线信道与发射功率限制的官方签名监管数据库",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-082314/fw-regulatory.db",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/fw-regulatory.db",
       "rel_path": "regulatory.db",
       "sha256": "7e236caecd939c8ec98be4870bf30422f28ffef2565a38aaaa2d9ddabd0c2641",
       "size_bytes": 6348,
       "match_firmware": [
         "regulatory.db"
       ],
-      "match_modalias": [
-        "pci:v"
-      ],
+      "match_modalias": [],
       "signature_ed25519": "019d27b8660222d013571d5248801fae9ddca1c696f05d4b2e24cf0f13c602f6b9f9d0537f67aae8561b339b426e7d6dcf4132faacb74ea48e4a9ff94eb9fa00"
     },
     {
@@ -27,16 +25,14 @@
       "kind": "firmware",
       "name": "Wi-Fi 无线监管数据库签名 (regulatory.db.p7s)",
       "description": "cfg80211 regulatory.db 配套内核校验签名文件",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-082314/fw-regulatory.db.p7s",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/fw-regulatory.db.p7s",
       "rel_path": "regulatory.db.p7s",
       "sha256": "50332f0db09b8bcc719235ec4985c27377f2cc2f42abb7b5dcf951866c5a888a",
       "size_bytes": 1085,
       "match_firmware": [
         "regulatory.db.p7s"
       ],
-      "match_modalias": [
-        "pci:v"
-      ],
+      "match_modalias": [],
       "signature_ed25519": "2ac5d8bf0eff7c4d386a58b9205ff9d59e3bfd74a11726b90fb75cde6923eda14508b62693dc707bc72bb60dc4c872c76624955e869c3ae0d07ff48585abe90b"
     }
   ]
