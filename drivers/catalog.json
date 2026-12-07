@@ -2,8 +2,8 @@
   "schema": "farkos-driver-catalog-v1",
   "product": "Fark-OS",
   "arch": "x86_64",
-  "build_tag": "20261207-210855",
-  "release_tag": "v6.0.0-20261207-210855",
+  "build_tag": "20261207-222852",
+  "release_tag": "v6.0.0-20261207-222852",
   "items": [
     {
       "id": "fw.wireless.regdb",

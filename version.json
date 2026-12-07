@@ -6,8 +6,8 @@
   "version": "6.0.0",
   "latest_version": "6.0.0",
   "build_code": 60000,
-  "build_tag": "20261207-210855",
-  "update_id": "20261207-210855-6.0.0-x86_64",
+  "build_tag": "20261207-222852",
+  "update_id": "20261207-222852-6.0.0-x86_64",
   "release_date": "2026-12-07",
   "min_from_version": "5.0.0",
   "force_update": false,
@@ -47,17 +47,17 @@
   },
   "incremental_steps": [
     {
-      "build_tag": "20261207-210855",
-      "update_id": "20261207-210855-6.0.0-x86_64-all",
+      "build_tag": "20261207-222852",
+      "update_id": "20261207-222852-6.0.0-x86_64-all",
       "from_version": "6.0.0",
       "to_version": "6.0.0",
       "release_date": "2026-12-07",
       "summary": "Fark-OS 6.0.0 -> 6.0.0 (all) 五轨分离增量更新包",
       "channels": {
         "patch": {
-          "id": "track-20261207-210855-patch",
-          "update_id": "20261207-210855-6.0.0-x86_64-all-patch",
-          "content_sha256": "3137fc1a2187e4cda2f86aff6365b20048dc48b32c7f769ac6598e77045bd832",
+          "id": "track-20261207-222852-patch",
+          "update_id": "20261207-222852-6.0.0-x86_64-all-patch",
+          "content_sha256": "3af5f81bee7be2b6b9d8cb37d7397763de7515135c6c06d1f0c0720afb6aea9c",
           "category": "patch",
           "target_editions": [
             "all"
@@ -69,15 +69,15 @@
           "reboot_required": true,
           "includes_kernel": false,
           "format": "fkpatch",
-          "changelog": "系统核心交互与兼容性轻量热补丁（变更 7 项，清理 0 项）",
-          "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-210855/20261207-210855-6.0.0-x86_64-all-patch.fkpatch",
-          "sha256": "1b413f308c328a7167a2e511bd713aff5d01df5e3c7a8b90e8a540ef9491a3c7",
-          "size_bytes": 3976192
+          "changelog": "系统核心交互与兼容性轻量热补丁（变更 9 项，清理 0 项）",
+          "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/20261207-222852-6.0.0-x86_64-all-patch.fkpatch",
+          "sha256": "28571d4e31bf71b18bf0b1022d57f3c84e774f90a09402ac63d07ef51ff3436b",
+          "size_bytes": 4733952
         },
         "system": {
-          "id": "track-20261207-210855-system",
-          "update_id": "20261207-210855-6.0.0-x86_64-all-system",
-          "content_sha256": "3525f1bf5f52f53523bfd7be40998925e3ac3e8e79dd083b639f012aeca663fe",
+          "id": "track-20261207-222852-system",
+          "update_id": "20261207-222852-6.0.0-x86_64-all-system",
+          "content_sha256": "8cbc555a07d63b88a993bb84c830f91d78fd2e5b41406da054dae0b291de25bc",
           "category": "system",
           "target_editions": [
             "all"
@@ -90,14 +90,35 @@
           "includes_kernel": true,
           "format": "fkpatch",
           "changelog": "系统底层运行时与内核引导组件更新（变更 1 项，清理 0 项）",
-          "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-210855/20261207-210855-6.0.0-x86_64-all-system.fkpatch",
-          "sha256": "005a2e2ac61f31dadf334bb421cefeb69a1a1a5188f536f4afa8586c5bff7c44",
-          "size_bytes": 32076800
-        }
+          "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/20261207-222852-6.0.0-x86_64-all-system.fkpatch",
+          "sha256": "347fd1891d1eca882060be1ca144cd31081e70b613ef0f01c4ff1ccecd96cb2a",
+          "size_bytes": 32077824
+        },
+        "system_apps": []
       }
     }
   ],
-  "standalone_updates": [],
+  "standalone_updates": [
+    {
+      "id": "app-com.farkos.flclash-20261207-222852",
+      "update_id": "20261207-222852-0.9.5-x86_64-all-app-com.farkos.flclash",
+      "app_id": "com.farkos.flclash",
+      "category": "system_apps",
+      "format": "fkapp",
+      "target_editions": [
+        "all"
+      ],
+      "requires_installed": "app:com.farkos.flclash",
+      "name": "FlClash 代理客户端",
+      "version": "0.9.5",
+      "required": false,
+      "reboot_required": false,
+      "changelog": "FlClash 官方原版代理客户端免重启热更新（仅推送给已安装用户）",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/com.farkos.flclash-0.9.5-x86_64.fkapp",
+      "sha256": "582f53e90e6d0d6b52998047a832b7a054ba87b89dc91285e0cc35a25a02561e",
+      "size_bytes": 161541120
+    }
+  ],
   "extensions": [
     {
       "id": "farklinux",
@@ -151,6 +172,21 @@
       "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.chromium-136.0.0-x86_64.fkapp",
       "sha256": "f4d8bac486860b727076222333877ca5dbcecc890c16b03377c561f77d8a9aff",
       "size_bytes": 135904256
+    },
+    {
+      "id": "com.farkos.flclash",
+      "app_id": "com.farkos.flclash",
+      "name": "FlClash 代理客户端",
+      "category": "network",
+      "version": "0.9.5",
+      "format": "fkapp",
+      "optional": true,
+      "recommended": true,
+      "default_selected": false,
+      "description": "FlClash v0.9.5 官方原版代理客户端（独立 glibc+GTK3+Wayland 隔离运行时，支持 TUN 透明代理与 Fark-OS 系统代理联动）",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/com.farkos.flclash-0.9.5-x86_64.fkapp",
+      "sha256": "582f53e90e6d0d6b52998047a832b7a054ba87b89dc91285e0cc35a25a02561e",
+      "size_bytes": 161541120
     },
     {
       "id": "farklinux",

@@ -1,6 +1,6 @@
 {
   "schema": "farkos-assets-registry-v1",
-  "updated_tag": "v6.0.0-20261207-210855",
+  "updated_tag": "v6.0.0-20261207-222852",
   "by_sha256": {
     "9e5456f6ada0b58b511f25baf4b2d7c947381bd02f29d7d25305747165955b46": {
       "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/20261207-144742-6.0.0-x86_64-lite.fkupdate",
@@ -241,6 +241,24 @@
       "filename": "20261207-210855-6.0.0-x86_64-all-system.fkpatch",
       "size_bytes": 32076800,
       "release_tag": "v6.0.0-20261207-210855"
+    },
+    "28571d4e31bf71b18bf0b1022d57f3c84e774f90a09402ac63d07ef51ff3436b": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/20261207-222852-6.0.0-x86_64-all-patch.fkpatch",
+      "filename": "20261207-222852-6.0.0-x86_64-all-patch.fkpatch",
+      "size_bytes": 4733952,
+      "release_tag": "v6.0.0-20261207-222852"
+    },
+    "347fd1891d1eca882060be1ca144cd31081e70b613ef0f01c4ff1ccecd96cb2a": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/20261207-222852-6.0.0-x86_64-all-system.fkpatch",
+      "filename": "20261207-222852-6.0.0-x86_64-all-system.fkpatch",
+      "size_bytes": 32077824,
+      "release_tag": "v6.0.0-20261207-222852"
+    },
+    "582f53e90e6d0d6b52998047a832b7a054ba87b89dc91285e0cc35a25a02561e": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/com.farkos.flclash-0.9.5-x86_64.fkapp",
+      "filename": "com.farkos.flclash-0.9.5-x86_64.fkapp",
+      "size_bytes": 161541120,
+      "release_tag": "v6.0.0-20261207-222852"
     }
   }
 }

@@ -2,8 +2,8 @@
   "schema": "farkos-store-index-v1",
   "product": "Fark-OS",
   "arch": "x86_64",
-  "build_tag": "20261207-210855",
-  "release_tag": "v6.0.0-20261207-210855",
+  "build_tag": "20261207-222852",
+  "release_tag": "v6.0.0-20261207-222852",
   "packages": [
     {
       "id": "com.farkos.chromium",
@@ -18,6 +18,20 @@
       "sha256": "f4d8bac486860b727076222333877ca5dbcecc890c16b03377c561f77d8a9aff",
       "repo_file": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.chromium-136.0.0-x86_64.fkapp",
       "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.chromium-136.0.0-x86_64.fkapp"
+    },
+    {
+      "id": "com.farkos.flclash",
+      "name": "FlClash",
+      "version": "0.9.5",
+      "category": "Internet",
+      "description": "Fark-OS 6.0 FlClash v0.9.5 Isolated Wayland Runtime (TUN + System Proxy)",
+      "entry": "bin/fark-flclash",
+      "icon": "icon_flclash.png",
+      "size_kb": 157755,
+      "size_bytes": 161541120,
+      "sha256": "582f53e90e6d0d6b52998047a832b7a054ba87b89dc91285e0cc35a25a02561e",
+      "repo_file": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/com.farkos.flclash-0.9.5-x86_64.fkapp",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-222852/com.farkos.flclash-0.9.5-x86_64.fkapp"
     },
     {
       "id": "com.farkos.calc",
