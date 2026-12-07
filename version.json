@@ -6,8 +6,8 @@
   "version": "6.0.0",
   "latest_version": "6.0.0",
   "build_code": 60000,
-  "build_tag": "20261207-161446",
-  "update_id": "20261207-161446-6.0.0-x86_64",
+  "build_tag": "20261207-210855",
+  "update_id": "20261207-210855-6.0.0-x86_64",
   "release_date": "2026-12-07",
   "min_from_version": "5.0.0",
   "force_update": false,
@@ -47,17 +47,17 @@
   },
   "incremental_steps": [
     {
-      "build_tag": "20261207-161446",
-      "update_id": "20261207-161446-6.0.0-x86_64-all",
+      "build_tag": "20261207-210855",
+      "update_id": "20261207-210855-6.0.0-x86_64-all",
       "from_version": "6.0.0",
       "to_version": "6.0.0",
       "release_date": "2026-12-07",
       "summary": "Fark-OS 6.0.0 -> 6.0.0 (all) 五轨分离增量更新包",
       "channels": {
         "patch": {
-          "id": "track-20261207-161446-patch",
-          "update_id": "20261207-161446-6.0.0-x86_64-all-patch",
-          "content_sha256": "89619b06c0993934269209bfc5199ab7b8ae2e7f23f4cc3c20701be232a53ba8",
+          "id": "track-20261207-210855-patch",
+          "update_id": "20261207-210855-6.0.0-x86_64-all-patch",
+          "content_sha256": "3137fc1a2187e4cda2f86aff6365b20048dc48b32c7f769ac6598e77045bd832",
           "category": "patch",
           "target_editions": [
             "all"
@@ -69,15 +69,15 @@
           "reboot_required": true,
           "includes_kernel": false,
           "format": "fkpatch",
-          "changelog": "系统核心交互与兼容性轻量热补丁（变更 9 项，清理 0 项）",
-          "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/20261207-161446-6.0.0-x86_64-all-patch.fkpatch",
-          "sha256": "9d87ea077d055ef71b2eabb1703edcff21438996efd834d535ffeec225367da0",
-          "size_bytes": 4480000
+          "changelog": "系统核心交互与兼容性轻量热补丁（变更 7 项，清理 0 项）",
+          "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-210855/20261207-210855-6.0.0-x86_64-all-patch.fkpatch",
+          "sha256": "1b413f308c328a7167a2e511bd713aff5d01df5e3c7a8b90e8a540ef9491a3c7",
+          "size_bytes": 3976192
         },
         "system": {
-          "id": "track-20261207-161446-system",
-          "update_id": "20261207-161446-6.0.0-x86_64-all-system",
-          "content_sha256": "d6aaeab3fd0d963bac5f0baf7b8a91752f4f8a1c61b223a6b9086e8ae0643c44",
+          "id": "track-20261207-210855-system",
+          "update_id": "20261207-210855-6.0.0-x86_64-all-system",
+          "content_sha256": "3525f1bf5f52f53523bfd7be40998925e3ac3e8e79dd083b639f012aeca663fe",
           "category": "system",
           "target_editions": [
             "all"
@@ -89,193 +89,11 @@
           "reboot_required": true,
           "includes_kernel": true,
           "format": "fkpatch",
-          "changelog": "系统底层运行时与内核引导组件更新（变更 1 项，清理 2 项）",
-          "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/20261207-161446-6.0.0-x86_64-all-system.fkpatch",
-          "sha256": "7323e3485fbb628332fcfd82b1c9ff187c5fd0fd8d51e7886116c3d7fdfa7ff7",
-          "size_bytes": 46682624
-        },
-        "system_apps": [
-          {
-            "id": "app-com.farkos.calc-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.calc",
-            "content_sha256": "ad80c9e01d06c5250796e68656e0ccb20a141d70308869ca5a3f928e23968203",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.calc",
-            "name": "计算器",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.calc-6.0.0.fkapp",
-            "sha256": "ad80c9e01d06c5250796e68656e0ccb20a141d70308869ca5a3f928e23968203",
-            "size_bytes": 203264
-          },
-          {
-            "id": "app-com.farkos.chromium-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.chromium",
-            "content_sha256": "6993b46aef932d4695cf82c6cabc978fd9ccf752d5a73b488f76f59caf6bfa7a",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.chromium",
-            "name": "Chromium 136 浏览器",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.chromium-6.0.0.fkapp",
-            "sha256": "6993b46aef932d4695cf82c6cabc978fd9ccf752d5a73b488f76f59caf6bfa7a",
-            "size_bytes": 293376
-          },
-          {
-            "id": "app-com.farkos.diskmgr-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.diskmgr",
-            "content_sha256": "8d2cba535c37a6ecad06a939f0f1937f54671d279745755690077ecdd8be828d",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.diskmgr",
-            "name": "磁盘管理工具",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.diskmgr-6.0.0.fkapp",
-            "sha256": "8d2cba535c37a6ecad06a939f0f1937f54671d279745755690077ecdd8be828d",
-            "size_bytes": 672768
-          },
-          {
-            "id": "app-com.farkos.notepad-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.notepad",
-            "content_sha256": "ae7f157f99651c76709ba0e3aa32de35523588e993c4d7124caea45be8024090",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.notepad",
-            "name": "文本编辑器",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.notepad-6.0.0.fkapp",
-            "sha256": "ae7f157f99651c76709ba0e3aa32de35523588e993c4d7124caea45be8024090",
-            "size_bytes": 227840
-          },
-          {
-            "id": "app-com.farkos.paint-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.paint",
-            "content_sha256": "95c098accc69363678d393cf15c76ee92b291cf086c5f9e876466dd02970592d",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.paint",
-            "name": "画图",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.paint-6.0.0.fkapp",
-            "sha256": "95c098accc69363678d393cf15c76ee92b291cf086c5f9e876466dd02970592d",
-            "size_bytes": 224256
-          },
-          {
-            "id": "app-com.farkos.pdf-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.pdf",
-            "content_sha256": "8ba63ef644e251e81bc958f1d800e97a479ffdf35c346787609bfeeeab2edc26",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.pdf",
-            "name": "PDF 阅读器",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.pdf-6.0.0.fkapp",
-            "sha256": "8ba63ef644e251e81bc958f1d800e97a479ffdf35c346787609bfeeeab2edc26",
-            "size_bytes": 272384
-          },
-          {
-            "id": "app-com.farkos.player-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.player",
-            "content_sha256": "ffde239dc387907eae5a00befc6a3f3abdac50f6a732dab6f402f64642977d91",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.player",
-            "name": "FFmpeg 媒体播放器",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.player-6.0.0.fkapp",
-            "sha256": "ffde239dc387907eae5a00befc6a3f3abdac50f6a732dab6f402f64642977d91",
-            "size_bytes": 289280
-          },
-          {
-            "id": "app-com.farkos.taskmgr-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.taskmgr",
-            "content_sha256": "cce7338a7659a086d76b5ef98fb0877d23d2ae9bec2690b2d828542e4afd4ecd",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.taskmgr",
-            "name": "任务管理器",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.taskmgr-6.0.0.fkapp",
-            "sha256": "cce7338a7659a086d76b5ef98fb0877d23d2ae9bec2690b2d828542e4afd4ecd",
-            "size_bytes": 304640
-          },
-          {
-            "id": "app-com.farkos.viewer-20261207-161446",
-            "update_id": "20261207-161446-6.0.0-x86_64-all-app-com.farkos.viewer",
-            "content_sha256": "0c42c7a393cc7b37687835ca24ad7f3f754389445b60150cb95fe37b983c2045",
-            "category": "system_apps",
-            "target_editions": [
-              "all"
-            ],
-            "app_id": "com.farkos.viewer",
-            "name": "图片查看器",
-            "version": "6.0.0",
-            "required": false,
-            "force_update": false,
-            "reboot_required": false,
-            "format": "fkapp",
-            "changelog": "系统内置应用免重启热更新",
-            "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.viewer-6.0.0.fkapp",
-            "sha256": "0c42c7a393cc7b37687835ca24ad7f3f754389445b60150cb95fe37b983c2045",
-            "size_bytes": 227840
-          }
-        ]
+          "changelog": "系统底层运行时与内核引导组件更新（变更 1 项，清理 0 项）",
+          "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-210855/20261207-210855-6.0.0-x86_64-all-system.fkpatch",
+          "sha256": "005a2e2ac61f31dadf334bb421cefeb69a1a1a5188f536f4afa8586c5bff7c44",
+          "size_bytes": 32076800
+        }
       }
     }
   ],
@@ -380,5 +198,5 @@
       "size_bytes": 966146560
     }
   ],
-  "release_mode": "full_iso"
+  "release_mode": "ota_only"
 }

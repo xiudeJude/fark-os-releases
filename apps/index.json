@@ -2,8 +2,8 @@
   "schema": "farkos-store-index-v1",
   "product": "Fark-OS",
   "arch": "x86_64",
-  "build_tag": "20261207-161446",
-  "release_tag": "v6.0.0-20261207-161446",
+  "build_tag": "20261207-210855",
+  "release_tag": "v6.0.0-20261207-210855",
   "packages": [
     {
       "id": "com.farkos.chromium",
