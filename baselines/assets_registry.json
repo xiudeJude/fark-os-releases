@@ -1,0 +1,222 @@
+{
+  "schema": "farkos-assets-registry-v1",
+  "updated_tag": "v6.0.0-20261207-161446",
+  "by_sha256": {
+    "9e5456f6ada0b58b511f25baf4b2d7c947381bd02f29d7d25305747165955b46": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/20261207-144742-6.0.0-x86_64-lite.fkupdate",
+      "filename": "20261207-144742-6.0.0-x86_64-lite.fkupdate",
+      "size_bytes": 738361344,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "264d91c124a763262a376c5f6edc218b133e70414246bc223cf60704bd88feb8": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/20261207-144742-6.0.0-x86_64-full.fkupdate",
+      "filename": "20261207-144742-6.0.0-x86_64-full.fkupdate",
+      "size_bytes": 738385920,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "ced925ee3c486763d798080f84cdb2f8dfcd217421783938da4abf9c0ff2162d": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farklinux.fkext",
+      "filename": "farklinux.fkext",
+      "size_bytes": 262656,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "88c3f2c132599ee18e211b2ce88428d5be046f57339340e26e04554ad9b572b7": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farkwin.fkext",
+      "filename": "farkwin.fkext",
+      "size_bytes": 123159040,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "0fbb53b972af4c9833160b7bbdbfb14cb2f25b18e3f87d8521e6d5f4e7ca711d": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farkdroid.fkext",
+      "filename": "farkdroid.fkext",
+      "size_bytes": 966146560,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "17439553463d3f6410b1932dc1bf2d7fb60d34750c50d1d385c1f49f9de8e400": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.chromium-136.0.0-x86_64.fkapp",
+      "filename": "com.farkos.chromium-136.0.0-x86_64.fkapp",
+      "size_bytes": 135904256,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "79804fa2781d2bbd8577d7d2e0b833f7a936d1d074a6077220e2107428dc6340": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.calc.fkapp",
+      "filename": "com.farkos.calc.fkapp",
+      "size_bytes": 203264,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "80950e35aeebefa050aec267ec030e2ca49f551a4a4c80b341230f6d070dfa25": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.diskmgr.fkapp",
+      "filename": "com.farkos.diskmgr.fkapp",
+      "size_bytes": 672768,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "e50171c823a360fdf1f7ba51af331960ae25ff65bbb200ccf69689f1c7f185c5": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.notepad.fkapp",
+      "filename": "com.farkos.notepad.fkapp",
+      "size_bytes": 227840,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "9c1db43642a5b511d086aaca161ce6cb439d9ab6b73c1de2cc5d5f789dd4305b": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.paint.fkapp",
+      "filename": "com.farkos.paint.fkapp",
+      "size_bytes": 224256,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "65b4bc988e332623bed1242eb2058cffb42a2758df3d825c57a0be5c46acee0a": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.pdf.fkapp",
+      "filename": "com.farkos.pdf.fkapp",
+      "size_bytes": 272384,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "bb1ec059abe43ab4403604e9223592e945c2ca3e55bec0b200940b6f12e3e029": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.player.fkapp",
+      "filename": "com.farkos.player.fkapp",
+      "size_bytes": 289280,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "f4b7df01f530d88b880a2d6a48237bb8014cc29ed81794445dcfcb748a1f2d2d": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.taskmgr.fkapp",
+      "filename": "com.farkos.taskmgr.fkapp",
+      "size_bytes": 304640,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "1aad4d517a492b29a16b0c9a25eff05804aa52d7a79be6a6935826b2191bb4a6": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.viewer.fkapp",
+      "filename": "com.farkos.viewer.fkapp",
+      "size_bytes": 227840,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "7e236caecd939c8ec98be4870bf30422f28ffef2565a38aaaa2d9ddabd0c2641": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/fw-regulatory.db",
+      "filename": "fw-regulatory.db",
+      "size_bytes": 6348,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "50332f0db09b8bcc719235ec4985c27377f2cc2f42abb7b5dcf951866c5a888a": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/fw-regulatory.db.p7s",
+      "filename": "fw-regulatory.db.p7s",
+      "size_bytes": 1085,
+      "release_tag": "v6.0.0-20261207-144742"
+    },
+    "9d87ea077d055ef71b2eabb1703edcff21438996efd834d535ffeec225367da0": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/20261207-161446-6.0.0-x86_64-all-patch.fkpatch",
+      "filename": "20261207-161446-6.0.0-x86_64-all-patch.fkpatch",
+      "size_bytes": 4480000,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "7323e3485fbb628332fcfd82b1c9ff187c5fd0fd8d51e7886116c3d7fdfa7ff7": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/20261207-161446-6.0.0-x86_64-all-system.fkpatch",
+      "filename": "20261207-161446-6.0.0-x86_64-all-system.fkpatch",
+      "size_bytes": 46682624,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "ad80c9e01d06c5250796e68656e0ccb20a141d70308869ca5a3f928e23968203": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.calc-6.0.0.fkapp",
+      "filename": "com.farkos.calc-6.0.0.fkapp",
+      "size_bytes": 203264,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "6993b46aef932d4695cf82c6cabc978fd9ccf752d5a73b488f76f59caf6bfa7a": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.chromium-6.0.0.fkapp",
+      "filename": "com.farkos.chromium-6.0.0.fkapp",
+      "size_bytes": 293376,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "8d2cba535c37a6ecad06a939f0f1937f54671d279745755690077ecdd8be828d": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.diskmgr-6.0.0.fkapp",
+      "filename": "com.farkos.diskmgr-6.0.0.fkapp",
+      "size_bytes": 672768,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "ae7f157f99651c76709ba0e3aa32de35523588e993c4d7124caea45be8024090": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.notepad-6.0.0.fkapp",
+      "filename": "com.farkos.notepad-6.0.0.fkapp",
+      "size_bytes": 227840,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "95c098accc69363678d393cf15c76ee92b291cf086c5f9e876466dd02970592d": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.paint-6.0.0.fkapp",
+      "filename": "com.farkos.paint-6.0.0.fkapp",
+      "size_bytes": 224256,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "8ba63ef644e251e81bc958f1d800e97a479ffdf35c346787609bfeeeab2edc26": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.pdf-6.0.0.fkapp",
+      "filename": "com.farkos.pdf-6.0.0.fkapp",
+      "size_bytes": 272384,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "ffde239dc387907eae5a00befc6a3f3abdac50f6a732dab6f402f64642977d91": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.player-6.0.0.fkapp",
+      "filename": "com.farkos.player-6.0.0.fkapp",
+      "size_bytes": 289280,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "cce7338a7659a086d76b5ef98fb0877d23d2ae9bec2690b2d828542e4afd4ecd": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.taskmgr-6.0.0.fkapp",
+      "filename": "com.farkos.taskmgr-6.0.0.fkapp",
+      "size_bytes": 304640,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "0c42c7a393cc7b37687835ca24ad7f3f754389445b60150cb95fe37b983c2045": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.viewer-6.0.0.fkapp",
+      "filename": "com.farkos.viewer-6.0.0.fkapp",
+      "size_bytes": 227840,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "b6174aa46f231b134428417b8bf53c5db2a42d0040d76206fe0b1cd98572c681": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/farklinux.fkext",
+      "filename": "farklinux.fkext",
+      "size_bytes": 262656,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "5793e9c3fa0d33b75ca7b7a454912e8adc0da1102ec8e47e23128f3d7731fe0e": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/farkwin.fkext",
+      "filename": "farkwin.fkext",
+      "size_bytes": 123159040,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "a39182c08bbcff02868cb129de32a6fe9d54843ccd0a18448f121ff5c8edfacf": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/farkdroid.fkext",
+      "filename": "farkdroid.fkext",
+      "size_bytes": 966146560,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "f4d8bac486860b727076222333877ca5dbcecc890c16b03377c561f77d8a9aff": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/com.farkos.chromium-136.0.0-x86_64.fkapp",
+      "filename": "com.farkos.chromium-136.0.0-x86_64.fkapp",
+      "size_bytes": 135904256,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "41418305b9e92076e1aba516080ccb4749ddb7af3b4718b4dbd5d1ff41a86dd5": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/20261207-161446-6.0.0-x86_64-lite.fkupdate",
+      "filename": "20261207-161446-6.0.0-x86_64-lite.fkupdate",
+      "size_bytes": 738390528,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "e4411c2b5c8d119be48c0649776fe5065b6891a630783b4651533a8fc10250be": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/20261207-161446-6.0.0-x86_64-full.fkupdate",
+      "filename": "20261207-161446-6.0.0-x86_64-full.fkupdate",
+      "size_bytes": 738419200,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "02e3a33bd221119b9c566cd1c1c0332c806a835b4502e33ca28688d2c121712d": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/20261207-161446-6.0.0-x86_64-full.iso",
+      "filename": "20261207-161446-6.0.0-x86_64-full.iso",
+      "size_bytes": 2012413952,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "2861d3588f0c43bcff3fce5d2399b8de2c331a54e733c345ffe750c3ecfb9686": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/20261207-161446-6.0.0-x86_64-lite.iso",
+      "filename": "20261207-161446-6.0.0-x86_64-lite.iso",
+      "size_bytes": 786903040,
+      "release_tag": "v6.0.0-20261207-161446"
+    },
+    "61a4c9197a50f3fd09bfc8580058a0db4dea86a414e05ecc310e955a2da53d57": {
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-161446/FarkSDK-v6.0-x86_64.tar.gz",
+      "filename": "FarkSDK-v6.0-x86_64.tar.gz",
+      "size_bytes": 191015,
+      "release_tag": "v6.0.0-20261207-161446"
+    }
+  }
+}
