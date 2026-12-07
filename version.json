@@ -6,8 +6,8 @@
   "version": "6.0.0",
   "latest_version": "6.0.0",
   "build_code": 60000,
-  "build_tag": "20261207-132620",
-  "update_id": "20261207-132620-6.0.0-x86_64",
+  "build_tag": "20261207-144742",
+  "update_id": "20261207-144742-6.0.0-x86_64",
   "release_date": "2026-12-07",
   "min_from_version": "5.0.0",
   "force_update": false,
@@ -15,33 +15,33 @@
   "changelog": "Fark-OS 6.0.0 正式发行版（支持安全/驱动/功能/系统软件分类增量更新与全量兜底）",
   "full_package": {
     "format": "fkupdate",
-    "update_id": "20261207-132620-6.0.0-x86_64-lite",
-    "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/20261207-132620-6.0.0-x86_64-lite.fkupdate",
-    "sha256": "dac7b4b42d6c27630fc8dc47e56c4aa8a8d5037caae273aadd970c338782ddd2",
-    "size_bytes": 738341376,
+    "update_id": "20261207-144742-6.0.0-x86_64-lite",
+    "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/20261207-144742-6.0.0-x86_64-lite.fkupdate",
+    "sha256": "9e5456f6ada0b58b511f25baf4b2d7c947381bd02f29d7d25305747165955b46",
+    "size_bytes": 738361344,
     "kernel_sha256": "0f5ae9e4dc6ad8f705e0cfd49ae8f77f081a7f6101ae88f912b08b8e5fb714aa",
-    "initramfs_sha256": "f3eb23e2fc7dd255f505a74ce0b4234b1ae0192f1d6ab7ceb8279d3fe364744d",
-    "squashfs_sha256": "bd9a40bb898e71bce8790f123f4522ae6c97dc2fab79417d7dce6d10b731ed2f",
+    "initramfs_sha256": "1759d6d90a2d76a87daab847d27a1f9d40c2b3488a76f9cb01db6f0e2565f480",
+    "squashfs_sha256": "40024c87dc4f2d74f27e9e0d8745c128593e4b6a24e5c7bbf66ac11b492b0ba3",
     "editions": {
       "lite": {
         "format": "fkupdate",
-        "update_id": "20261207-132620-6.0.0-x86_64-lite",
-        "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/20261207-132620-6.0.0-x86_64-lite.fkupdate",
-        "sha256": "dac7b4b42d6c27630fc8dc47e56c4aa8a8d5037caae273aadd970c338782ddd2",
-        "size_bytes": 738341376,
+        "update_id": "20261207-144742-6.0.0-x86_64-lite",
+        "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/20261207-144742-6.0.0-x86_64-lite.fkupdate",
+        "sha256": "9e5456f6ada0b58b511f25baf4b2d7c947381bd02f29d7d25305747165955b46",
+        "size_bytes": 738361344,
         "kernel_sha256": "0f5ae9e4dc6ad8f705e0cfd49ae8f77f081a7f6101ae88f912b08b8e5fb714aa",
-        "initramfs_sha256": "f3eb23e2fc7dd255f505a74ce0b4234b1ae0192f1d6ab7ceb8279d3fe364744d",
-        "squashfs_sha256": "bd9a40bb898e71bce8790f123f4522ae6c97dc2fab79417d7dce6d10b731ed2f"
+        "initramfs_sha256": "1759d6d90a2d76a87daab847d27a1f9d40c2b3488a76f9cb01db6f0e2565f480",
+        "squashfs_sha256": "40024c87dc4f2d74f27e9e0d8745c128593e4b6a24e5c7bbf66ac11b492b0ba3"
       },
       "full": {
         "format": "fkupdate",
-        "update_id": "20261207-132620-6.0.0-x86_64-full",
-        "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/20261207-132620-6.0.0-x86_64-full.fkupdate",
-        "sha256": "93e9f83766ad587cd01a9d0abecd4ce63f52e4987c2d37178e0a7223d1945d5b",
-        "size_bytes": 738361856,
+        "update_id": "20261207-144742-6.0.0-x86_64-full",
+        "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/20261207-144742-6.0.0-x86_64-full.fkupdate",
+        "sha256": "264d91c124a763262a376c5f6edc218b133e70414246bc223cf60704bd88feb8",
+        "size_bytes": 738385920,
         "kernel_sha256": "0f5ae9e4dc6ad8f705e0cfd49ae8f77f081a7f6101ae88f912b08b8e5fb714aa",
-        "initramfs_sha256": "e806706f42e5d15301a0f39b0472e2e0b9f8b188be753730f9ca052e0994173d",
-        "squashfs_sha256": "af172341c4f26f48e6e6c1289c734f91339524bde4bde23f0a3cae16ae821b1f"
+        "initramfs_sha256": "7a42443b8b14ec8bac24968a73737f155d09c63139a10ce18a2fd1f2d2646c88",
+        "squashfs_sha256": "acff650ec4c12ababa1d3d2e89b0ad4e02f29453fa8fd2d297899a13128c3835"
       }
     }
   },
@@ -60,8 +60,8 @@
       "recommended": false,
       "default_selected": false,
       "description": "Fark-OS 6.0 gcompat + FUSE 与 Wayland 隔离兼容运行时",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/farklinux.fkext",
-      "sha256": "226ba7fafb3c290fcfd019042c76d7a0de76a7e2386c05b84b561b5643c7f8c6",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farklinux.fkext",
+      "sha256": "ced925ee3c486763d798080f84cdb2f8dfcd217421783938da4abf9c0ff2162d",
       "size_bytes": 262656
     },
     {
@@ -75,8 +75,8 @@
       "recommended": false,
       "default_selected": false,
       "description": "Fark-OS 6.0 Wine 9.17 原生 Wayland 与独立前缀运行时",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/farkwin.fkext",
-      "sha256": "7793a0bcca156418f15581940ac5f7d3f6957463f47d6d1622bdaf16dfd31f6e",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farkwin.fkext",
+      "sha256": "88c3f2c132599ee18e211b2ce88428d5be046f57339340e26e04554ad9b572b7",
       "size_bytes": 123159040
     },
     {
@@ -90,9 +90,9 @@
       "recommended": false,
       "default_selected": false,
       "description": "Fark-OS 6.0 Waydroid 1.4.3 + LXC + Android 13 x86_64 运行时",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/farkdroid.fkext",
-      "sha256": "be5bcfedd439013800e2e21aef50c7faf45382a03a2f7a6446505613e197c893",
-      "size_bytes": 966134784
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farkdroid.fkext",
+      "sha256": "0fbb53b972af4c9833160b7bbdbfb14cb2f25b18e3f87d8521e6d5f4e7ca711d",
+      "size_bytes": 966146560
     }
   ],
   "oobe_resources": [
@@ -107,9 +107,9 @@
       "recommended": true,
       "default_selected": true,
       "description": "Chromium 136 现代网页浏览器独立安装包（独立目录隔离与原生 Wayland 支持，供 OOBE 最终步与系统设置在线获取）",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/com.farkos.chromium-136.0.0-x86_64.fkapp",
-      "sha256": "2acf1c0d5dffe4f9a0ac49a03f6206416ac98d645637b90063c979a664b77997",
-      "size_bytes": 135903744
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/com.farkos.chromium-136.0.0-x86_64.fkapp",
+      "sha256": "17439553463d3f6410b1932dc1bf2d7fb60d34750c50d1d385c1f49f9de8e400",
+      "size_bytes": 135904256
     },
     {
       "id": "farklinux",
@@ -122,8 +122,8 @@
       "recommended": false,
       "default_selected": false,
       "description": "Fark-OS 6.0 gcompat + FUSE 与 Wayland 隔离兼容运行时",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/farklinux.fkext",
-      "sha256": "226ba7fafb3c290fcfd019042c76d7a0de76a7e2386c05b84b561b5643c7f8c6",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farklinux.fkext",
+      "sha256": "ced925ee3c486763d798080f84cdb2f8dfcd217421783938da4abf9c0ff2162d",
       "size_bytes": 262656
     },
     {
@@ -137,8 +137,8 @@
       "recommended": false,
       "default_selected": false,
       "description": "Fark-OS 6.0 Wine 9.17 原生 Wayland 与独立前缀运行时",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/farkwin.fkext",
-      "sha256": "7793a0bcca156418f15581940ac5f7d3f6957463f47d6d1622bdaf16dfd31f6e",
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farkwin.fkext",
+      "sha256": "88c3f2c132599ee18e211b2ce88428d5be046f57339340e26e04554ad9b572b7",
       "size_bytes": 123159040
     },
     {
@@ -152,9 +152,9 @@
       "recommended": false,
       "default_selected": false,
       "description": "Fark-OS 6.0 Waydroid 1.4.3 + LXC + Android 13 x86_64 运行时",
-      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-132620/farkdroid.fkext",
-      "sha256": "be5bcfedd439013800e2e21aef50c7faf45382a03a2f7a6446505613e197c893",
-      "size_bytes": 966134784
+      "url": "https://github.com/xiudeJude/fark-os-releases/releases/download/v6.0.0-20261207-144742/farkdroid.fkext",
+      "sha256": "0fbb53b972af4c9833160b7bbdbfb14cb2f25b18e3f87d8521e6d5f4e7ca711d",
+      "size_bytes": 966146560
     }
   ]
 }
